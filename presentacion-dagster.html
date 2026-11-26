@@ -1,0 +1,2588 @@
+<!DOCTYPE html>
+<html lang="es"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwOTE4MjQ0MTAwOTQyOTQwNTU0NiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzJmZDhmZGNiNzQwOTA3NWNfcHJlc2VudGFjaW9uLWRhZ3N0ZXIuaHRtbC00NjQifSwiZXhwIjoxNzk1NzMxNTQ5LCJpYXQiOjE3OTU3Mjc5NDksImFsZyI6IlJTMjU2In0.IH23UjynZFXxFbN__zsrMo8e_F8FCcdt8Z9kDKO4JCdJcTIe5HCgfrwBf_49dDdnFeH8HOwOLXoIQpFex-eFcQoZrDuml0AgJadcjtu-0rpCMadadwNRti-aMwr8gMc0fyFozZ4A5bQ9owseIUyFn_S76iRPfSlpwA4XTI09cAqTRtFQVSHsfXROzcTwlY717bcd2oZAJl9PeNbN7_UxLuUJ4eX1tzN95WiDlEOjPwWKvkrunh0yqO8nPcQDH6NUHwdsCMe7C7UZzCRaOizZWnYe0UiyC6q9wW8TuFYrRVi79V9rnZVhp64VBxU-gWs4x1j_A7ELZfW31E5FlbFSAQ","c_2fd8fdcb7409075c_presentacion-dagster.html-464")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dagster · El orquestador de datos orientado a assets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       VARIABLES Y TEMAS (OSCURO POR DEFECTO / CLARO EN SLIDES 06 Y 08)
+       ========================================================================== */
+    :root {
+      --bg: #0F1221;
+      --bg-radial: radial-gradient(circle at 78% 22%, rgba(110, 101, 255, 0.16) 0%, rgba(15, 18, 33, 0) 58%),
+                   radial-gradient(circle at 18% 85%, rgba(44, 226, 148, 0.08) 0%, rgba(15, 18, 33, 0) 50%);
+      --card-bg: #171B30;
+      --card-border: #2A2F4F;
+      --card-hover: #6E65FF;
+      --card-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      --text-main: #F8FAFC;
+      --text-sec: #94A3B8;
+      --accent: #6E65FF;
+      --emerald: #2CE294;
+      --node-visited: #6E65FF;
+      --node-pending: #262B44;
+      --line-pending: #262B44;
+      --pill-bg: rgba(23, 27, 48, 0.85);
+      --pill-border: rgba(44, 226, 148, 0.3);
+      --slide-num: rgba(248, 250, 252, 0.07);
+      --dag-fill: #14182B;
+      --code-bg: #0B0E1A;
+      --code-header: #13172B;
+      --toolbar-bg: rgba(15, 18, 33, 0.82);
+      --toolbar-border: rgba(110, 101, 255, 0.25);
+      --toolbar-text: #E2E8F0;
+    }
+
+    body.theme-light {
+      --bg: #F8F9FC;
+      --bg-radial: radial-gradient(circle at 80% 20%, rgba(110, 101, 255, 0.08) 0%, rgba(248, 249, 252, 0) 55%);
+      --card-bg: #FFFFFF;
+      --card-border: #E2E8F0;
+      --card-hover: #6E65FF;
+      --card-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+      --text-main: #0F172A;
+      --text-sec: #475569;
+      --accent: #5449E8;
+      --node-visited: #5449E8;
+      --node-pending: #CBC6F0;
+      --line-pending: #D8D4F5;
+      --pill-bg: #FFFFFF;
+      --pill-border: rgba(15, 23, 42, 0.12);
+      --slide-num: rgba(15, 23, 42, 0.06);
+      --dag-fill: #FFFFFF;
+      --toolbar-bg: rgba(255, 255, 255, 0.9);
+      --toolbar-border: rgba(15, 23, 42, 0.12);
+      --toolbar-text: #0F172A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      background-image: var(--bg-radial);
+      color: var(--text-main);
+      transition: background-color 0.45s ease, color 0.35s ease;
+      user-select: none;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* ==========================================================================
+       BARRA LATERAL IZQUIERDA (PIPELINE DE 9 NODOS)
+       ========================================================================== */
+    .pipeline-nav {
+      position: fixed;
+      left: clamp(16px, 2.5vw, 38px);
+      top: 50%;
+      transform: translateY(-50%);
+      height: 76vh;
+      width: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 40;
+    }
+
+    .pipeline-track {
+      position: absolute;
+      top: 10px;
+      bottom: 10px;
+      left: 50%;
+      width: 3px;
+      transform: translateX(-50%);
+      background: var(--line-pending);
+      border-radius: 99px;
+      z-index: 1;
+      transition: background 0.4s ease;
+    }
+
+    .pipeline-progress {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      width: 3px;
+      height: 0%;
+      transform: translateX(-50%);
+      background: var(--node-visited);
+      border-radius: 99px;
+      z-index: 2;
+      transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1), background 0.4s ease;
+    }
+
+    .pipe-node {
+      position: relative;
+      z-index: 3;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--node-pending);
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      outline: none;
+    }
+
+    .pipe-node:hover {
+      transform: scale(1.35);
+      border-color: var(--emerald);
+    }
+
+    .pipe-node.visited {
+      background: var(--node-visited);
+      width: 15px;
+      height: 15px;
+    }
+
+    .pipe-node.active {
+      width: 22px;
+      height: 22px;
+      background: var(--emerald);
+      box-shadow: 0 0 0 6px rgba(44, 226, 148, 0.22), 0 0 18px rgba(44, 226, 148, 0.65);
+      animation: nodePulse 2.2s infinite ease-in-out;
+    }
+
+    .pipe-node::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      left: 32px;
+      top: 50%;
+      transform: translateY(-50%) translateX(-6px);
+      background: #171B30;
+      color: #F8FAFC;
+      border: 1px solid #2A2F4F;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    }
+
+    .pipe-node:hover::after {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+    }
+
+    @keyframes nodePulse {
+      0%, 100% { box-shadow: 0 0 0 5px rgba(44, 226, 148, 0.2), 0 0 16px rgba(44, 226, 148, 0.55); }
+      50% { box-shadow: 0 0 0 9px rgba(44, 226, 148, 0.1), 0 0 24px rgba(44, 226, 148, 0.85); }
+    }
+
+    /* ==========================================================================
+       CONTENEDOR PRINCIPAL DE DIAPOSITIVAS (16:9 RESPONSIVO)
+       ========================================================================== */
+    #deck {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      padding: clamp(28px, 4.5vh, 52px) clamp(36px, 5vw, 76px) clamp(48px, 6.5vh, 68px) clamp(76px, 8.5vw, 128px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(18px) scale(0.99);
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .slide.active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0) scale(1);
+      z-index: 10;
+    }
+
+    .slide-inner {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    /* Cabecera común */
+    .slide-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      z-index: 5;
+    }
+
+    .asset-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(11px, 1.05vw, 13px);
+      color: var(--text-sec);
+      backdrop-filter: blur(8px);
+    }
+
+    .asset-pill strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: dotBlink 2s infinite ease-in-out;
+    }
+
+    @keyframes dotBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.55; transform: scale(0.85); }
+    }
+
+    .slide-number {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(44px, 5.5vw, 78px);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--slide-num);
+      letter-spacing: -0.04em;
+      position: absolute;
+      right: 0;
+      bottom: -8px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Tipografía */
+    .slide-title {
+      font-size: clamp(32px, 3.8vw, 54px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: var(--text-main);
+      margin-bottom: clamp(12px, 1.8vh, 22px);
+    }
+
+    .slide-subtitle {
+      font-size: clamp(16px, 1.6vw, 22px);
+      line-height: 1.5;
+      color: var(--text-sec);
+      max-width: 880px;
+      margin-bottom: clamp(20px, 3vh, 36px);
+    }
+
+    .slide-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      z-index: 4;
+    }
+
+    /* ==========================================================================
+       SISTEMA DE ANIMACIONES (AUTOMÁTICO Y PASO A PASO)
+       ========================================================================== */
+    .anim-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .anim-item.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       TARJETAS Y GRIDS
+       ========================================================================== */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(16px, 2vw, 26px);
+      width: 100%;
+    }
+
+    .grid-2x2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(16px, 2vw, 24px);
+      width: 100%;
+      max-width: 960px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: clamp(20px, 2.6vh, 30px) clamp(20px, 2.2vw, 28px);
+      box-shadow: var(--card-shadow);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--card-hover);
+    }
+
+    .card-title {
+      font-size: clamp(18px, 1.65vw, 23px);
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card-desc {
+      font-size: clamp(14px, 1.25vw, 17px);
+      line-height: 1.5;
+      color: var(--text-sec);
+    }
+
+    .inline-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.9em;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(110, 101, 255, 0.16);
+      color: #A5B4FC;
+      border: 1px solid rgba(110, 101, 255, 0.3);
+    }
+
+    body.theme-light .inline-code {
+      background: rgba(84, 73, 232, 0.08);
+      color: #5449E8;
+      border-color: rgba(84, 73, 232, 0.2);
+    }
+
+    /* ==========================================================================
+       GRÁFICO DECORATIVO DAG (4 NODOS EN ROMBO)
+       ========================================================================== */
+    .dag-deco {
+      position: absolute;
+      right: 12px;
+      bottom: 24px;
+      width: clamp(210px, 22vw, 310px);
+      opacity: 0.92;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .dag-deco .dag-line {
+      stroke: #6E65FF;
+      stroke-width: 2.5;
+      fill: none;
+    }
+
+    .dag-deco .dag-pulse {
+      stroke: #2CE294;
+      stroke-width: 2.5;
+      fill: none;
+      stroke-dasharray: 12 88;
+      animation: flowDash 3.2s linear infinite;
+    }
+
+    .dag-deco .dag-node {
+      fill: var(--dag-fill);
+      stroke: #6E65FF;
+      stroke-width: 2.5;
+      transition: fill 0.4s ease;
+    }
+
+    @keyframes flowDash {
+      from { stroke-dashoffset: 100; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* ==========================================================================
+       DIAPOSITIVA 01: PORTADA
+       ========================================================================== */
+    .brand-pill {
+      background: #FFFFFF;
+      padding: 10px 22px;
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero-title {
+      font-size: clamp(58px, 7.2vw, 104px);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.02;
+      background: linear-gradient(135deg, #FFFFFF 35%, #A5B4FC 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(20px, 2.2vw, 30px);
+      color: var(--text-sec);
+      font-weight: 500;
+      margin-bottom: clamp(28px, 4.5vh, 48px);
+    }
+
+    .flow-diagram {
+      display: inline-flex;
+      align-items: center;
+      gap: clamp(12px, 1.8vw, 22px);
+      flex-wrap: wrap;
+    }
+
+    .flow-box {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(15px, 1.45vw, 20px);
+      font-weight: 600;
+      padding: clamp(12px, 1.6vh, 16px) clamp(18px, 2.2vw, 28px);
+      border-radius: 12px;
+      background: var(--card-bg);
+      border: 1.5px solid #6E65FF;
+      color: #F8FAFC;
+      box-shadow: 0 0 24px rgba(110, 101, 255, 0.2);
+      position: relative;
+    }
+
+    .flow-box.final {
+      border-color: var(--emerald);
+      box-shadow: 0 0 26px rgba(44, 226, 148, 0.25);
+    }
+
+    .flow-arrow {
+      font-size: clamp(22px, 2.4vw, 30px);
+      color: var(--emerald);
+      font-weight: 700;
+      animation: arrowPulse 1.8s infinite ease-in-out;
+    }
+
+    @keyframes arrowPulse {
+      0%, 100% { opacity: 0.55; transform: translateX(0); }
+      50% { opacity: 1; transform: translateX(4px); }
+    }
+
+    .hero-footer {
+      font-size: clamp(14px, 1.25vw, 17px);
+      color: var(--text-sec);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       DIAPOSITIVA 05: CÓDIGO Y TERMINAL
+       ========================================================================== */
+    .code-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(16px, 2vw, 26px);
+      width: 100%;
+    }
+
+    .code-window {
+      background: var(--code-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .code-win-header {
+      background: var(--code-header);
+      padding: 11px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .win-dots {
+      display: flex;
+      gap: 7px;
+    }
+
+    .win-dots span {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+    .win-dots span:nth-child(1) { background: #FF5F56; }
+    .win-dots span:nth-child(2) { background: #FFBD2E; }
+    .win-dots span:nth-child(3) { background: #27C93F; }
+
+    .win-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      color: var(--text-sec);
+    }
+
+    .code-content {
+      padding: clamp(16px, 2.2vh, 24px) clamp(16px, 1.8vw, 22px);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(12px, 1.1vw, 14.5px);
+      line-height: 1.75;
+      color: #E2E8F0;
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    .tok-prompt { color: #2CE294; font-weight: 700; }
+    .tok-cmd { color: #F8FAFC; }
+    .tok-comment { color: #64748B; font-style: italic; }
+    .tok-kw { color: #C084FC; font-weight: 600; }
+    .tok-dec { color: #2CE294; font-weight: 600; }
+    .tok-fn { color: #60A5FA; font-weight: 600; }
+    .tok-num { color: #FBBF24; }
+
+    .badge-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #6E65FF;
+      color: #FFFFFF;
+      margin-left: 6px;
+      vertical-align: middle;
+      box-shadow: 0 0 10px rgba(110, 101, 255, 0.55);
+    }
+
+    .badge-num.green {
+      background: #2CE294;
+      color: #0F1221;
+      box-shadow: 0 0 10px rgba(44, 226, 148, 0.55);
+    }
+
+    .legend-bar {
+      margin-top: clamp(16px, 2.4vh, 26px);
+      background: rgba(110, 101, 255, 0.12);
+      border: 1px solid rgba(110, 101, 255, 0.35);
+      border-radius: 12px;
+      padding: 13px 20px;
+      font-size: clamp(13px, 1.15vw, 15.5px);
+      color: #E2E8F0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       DIAPOSITIVA 06: COMPETENCIA (TEMA CLARO)
+       ========================================================================== */
+    .comp-card {
+      justify-content: flex-start;
+      gap: 16px;
+      padding: clamp(22px, 2.8vh, 32px) clamp(20px, 2vw, 26px);
+    }
+
+    .comp-card.featured {
+      border: 2px solid #6E65FF;
+      box-shadow: 0 16px 36px rgba(110, 101, 255, 0.14), 0 0 0 4px rgba(44, 226, 148, 0.12);
+      position: relative;
+    }
+
+    .comp-logo-wrap {
+      height: 58px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    /* ==========================================================================
+       DIAPOSITIVA 07: BARRA INFERIOR SALIDAS LABORALES
+       ========================================================================== */
+    .highlight-bar {
+      margin-top: clamp(18px, 2.8vh, 30px);
+      max-width: 960px;
+      background: linear-gradient(90deg, rgba(44, 226, 148, 0.14) 0%, rgba(110, 101, 255, 0.14) 100%);
+      border: 1px solid rgba(44, 226, 148, 0.35);
+      border-radius: 12px;
+      padding: 14px 22px;
+      font-size: clamp(15px, 1.35vw, 18px);
+      font-weight: 600;
+      color: #F8FAFC;
+    }
+
+    /* ==========================================================================
+       DIAPOSITIVA 08: DEMO EN VIVO (5 PASOS CON COPIAR)
+       ========================================================================== */
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(10px, 1.5vh, 16px);
+      max-width: 860px;
+      width: 100%;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: clamp(12px, 1.6vh, 17px) 20px;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .step-row:hover {
+      border-color: #6E65FF;
+      transform: translateX(4px);
+    }
+
+    .step-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #6E65FF, #5449E8);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-row:nth-child(4) .step-num,
+    .step-row:nth-child(5) .step-num {
+      background: linear-gradient(135deg, #2CE294, #10B981);
+      color: #0F1221;
+    }
+
+    .step-text {
+      font-size: clamp(15px, 1.3vw, 18px);
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .copy-btn {
+      background: rgba(84, 73, 232, 0.08);
+      color: #5449E8;
+      border: 1px solid rgba(84, 73, 232, 0.22);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .copy-btn:hover {
+      background: #5449E8;
+      color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       DIAPOSITIVA 09: DESPEDIDA + MASCOTA FLOTANTE
+       ========================================================================== */
+    .outro-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 40px;
+      width: 100%;
+    }
+
+    .run-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: rgba(44, 226, 148, 0.15);
+      border: 1.5px solid #2CE294;
+      color: #2CE294;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(16px, 1.5vw, 20px);
+      font-weight: 700;
+      margin: 18px 0 24px;
+      box-shadow: 0 0 24px rgba(44, 226, 148, 0.22);
+    }
+
+    .mascot-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .mascot-svg {
+      width: clamp(240px, 28vw, 370px);
+      height: auto;
+      animation: floatMascot 4.2s ease-in-out infinite;
+      filter: drop-shadow(0 24px 36px rgba(123, 104, 255, 0.28));
+    }
+
+    @keyframes floatMascot {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-16px) rotate(1.5deg); }
+    }
+
+    /* ==========================================================================
+       BARRA DE HERRAMIENTAS INFERIOR (AUTO-OCULTABLE)
+       ========================================================================== */
+    .toolbar {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--toolbar-bg);
+      border: 1px solid var(--toolbar-border);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      z-index: 60;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    .toolbar.hidden-idle {
+      opacity: 0;
+      transform: translateX(-50%) translateY(14px);
+      pointer-events: none;
+    }
+
+    .tb-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--toolbar-text);
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .tb-btn:hover {
+      background: rgba(110, 101, 255, 0.16);
+      border-color: rgba(110, 101, 255, 0.35);
+    }
+
+    .tb-btn.active-mode {
+      background: rgba(44, 226, 148, 0.18);
+      border-color: rgba(44, 226, 148, 0.5);
+      color: #2CE294;
+    }
+
+    body.theme-light .tb-btn.active-mode {
+      color: #059669;
+    }
+
+    .tb-divider {
+      width: 1px;
+      height: 18px;
+      background: var(--card-border);
+      margin: 0 2px;
+    }
+
+    .tb-counter {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sec);
+      padding: 0 6px;
+    }
+
+    /* ==========================================================================
+       VISTA DE CUADRÍCULA (TECLA G)
+       ========================================================================== */
+    .grid-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 12, 24, 0.92);
+      backdrop-filter: blur(14px);
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .grid-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .grid-overlay-header {
+      width: 100%;
+      max-width: 1080px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      color: #F8FAFC;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      width: 100%;
+      max-width: 1080px;
+    }
+
+    .overview-card {
+      background: #171B30;
+      border: 1.5px solid #2A2F4F;
+      border-radius: 14px;
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .overview-card.light-preview {
+      background: #F8F9FC;
+      border-color: #CBD5E1;
+      color: #0F172A;
+    }
+
+    .overview-card:hover,
+    .overview-card.current {
+      border-color: #2CE294;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 26px rgba(44, 226, 148, 0.2);
+    }
+
+    .ov-top {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #2CE294;
+    }
+
+    .overview-card.light-preview .ov-top {
+      color: #5449E8;
+    }
+
+    .ov-title {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    /* ==========================================================================
+       TOAST DE NOTIFICACIÓN
+       ========================================================================== */
+    #toast {
+      position: fixed;
+      top: 22px;
+      right: 26px;
+      background: #171B30;
+      color: #2CE294;
+      border: 1px solid #2CE294;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      z-index: 100;
+      opacity: 0;
+      transform: translateY(-10px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE PARA PANTALLAS PEQUEÑAS
+       ========================================================================== */
+    @media (max-width: 900px) {
+      .grid-3, .grid-2x2, .code-grid, .outro-layout, .overview-grid {
+        grid-template-columns: 1fr;
+      }
+      .dag-deco { display: none; }
+      .slide { padding: 20px 20px 64px 58px; }
+      .pipeline-nav { left: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA LATERAL IZQUIERDA: PIPELINE DE 9 NODOS -->
+  <aside class="pipeline-nav" aria-label="Navegación de diapositivas">
+    <div class="pipeline-track"></div>
+    <div class="pipeline-progress" id="pipelineProgress" style="height: 0%;"></div>
+    <button class="pipe-node active" data-slide="0" data-tooltip="01 · portada" aria-label="Diapositiva 1"></button>
+    <button class="pipe-node" data-slide="1" data-tooltip="02 · que_es" aria-label="Diapositiva 2"></button>
+    <button class="pipe-node" data-slide="2" data-tooltip="03 · ecosistema" aria-label="Diapositiva 3"></button>
+    <button class="pipe-node" data-slide="3" data-tooltip="04 · usos" aria-label="Diapositiva 4"></button>
+    <button class="pipe-node" data-slide="4" data-tooltip="05 · codigo_dg" aria-label="Diapositiva 5"></button>
+    <button class="pipe-node" data-slide="5" data-tooltip="06 · competencia" aria-label="Diapositiva 6"></button>
+    <button class="pipe-node" data-slide="6" data-tooltip="07 · empleo" aria-label="Diapositiva 7"></button>
+    <button class="pipe-node" data-slide="7" data-tooltip="08 · demo" aria-label="Diapositiva 8"></button>
+    <button class="pipe-node" data-slide="8" data-tooltip="09 · despedida" aria-label="Diapositiva 9"></button>
+  </aside>
+
+  <!-- CONTENEDOR DE LAS 9 DIAPOSITIVAS -->
+  <main id="deck">
+
+    <!-- ==================== DIAPOSITIVA 01 (OSCURO) ==================== -->
+    <section class="slide active" data-theme="dark" data-name="portada" data-title="Dagster: Portada">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>portada</strong> · Materialized</span>
+          </div>
+          <!-- Logo Dagster en píldora blanca -->
+          <div class="brand-pill anim-item revealed">
+            <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M32 6C17 6 8 17 8 30C8 36 11 41 15 44C12 47 9 48 6 47C9 52 15 53 20 50C18 54 16 57 12 58C18 60 25 57 29 52C30 56 32 59 35 60C38 57 39 53 39 49C43 52 48 53 53 50C49 48 47 45 46 42C52 39 56 33 56 26C56 14 46 6 32 6Z" fill="#6A53E8"></path>
+              <path d="M18 14C21 11 25 10 28 10" stroke="#A799FF" stroke-width="3" stroke-linecap="round"></path>
+              <circle cx="25" cy="28" r="6.5" fill="#FFFFFF"></circle>
+              <circle cx="40" cy="28" r="6.5" fill="#FFFFFF"></circle>
+              <circle cx="26.5" cy="28.5" r="3.5" fill="#0F1221"></circle>
+              <circle cx="41.5" cy="28.5" r="3.5" fill="#0F1221"></circle>
+              <circle cx="28" cy="27" r="1.2" fill="#FFFFFF"></circle>
+              <circle cx="43" cy="27" r="1.2" fill="#FFFFFF"></circle>
+            </svg>
+            <span style="color:#0F172A; font-weight:800; font-size:22px; letter-spacing:-0.03em;">dagster</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h1 class="hero-title anim-item revealed">Dagster</h1>
+          <p class="hero-subtitle anim-item revealed">El orquestador de datos orientado a assets</p>
+          <div class="flow-diagram anim-item revealed">
+            <div class="flow-box">datos_raw</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-box">datos_limpios</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-box final">informe</div>
+          </div>
+        </div>
+
+        <div class="hero-footer anim-item revealed">
+          <span>Clase introductoria · Eric Emmanuel Ramírez Duanca</span>
+        </div>
+        <div class="slide-number">01</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 02 (OSCURO) ==================== -->
+    <section class="slide" data-theme="dark" data-name="que_es" data-title="¿Qué es Dagster?">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>que_es</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h2 class="slide-title anim-item">¿Qué es Dagster?</h2>
+          <p class="slide-subtitle anim-item">Un orquestador open source, escrito en Python, para construir, ejecutar y vigilar pipelines de datos.</p>
+          <div class="grid-3">
+            <div class="card anim-item">
+              <div class="card-title"><span style="color:#6E65FF;">◆</span> Assets</div>
+              <div class="card-desc">Declaras los datos que quieres producir</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title"><span style="color:#2CE294;">☍</span> Lineage</div>
+              <div class="card-desc">Ves de dónde viene cada dato</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title"><span style="color:#60A5FA;">◉</span> Observabilidad</div>
+              <div class="card-desc">Runs, logs y checks en una interfaz</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DAG Decorativo -->
+        <svg class="dag-deco anim-item" viewBox="0 0 320 110">
+          <path class="dag-line" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <path class="dag-pulse" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <rect class="dag-node" x="8" y="34" width="66" height="42" rx="11"></rect>
+          <rect class="dag-node" x="128" y="6" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="128" y="68" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="246" y="34" width="66" height="42" rx="11"></rect>
+        </svg>
+        <div class="slide-number">02</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 03 (OSCURO) ==================== -->
+    <section class="slide" data-theme="dark" data-name="ecosistema" data-title="El ecosistema de Dagster">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>ecosistema</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h2 class="slide-title anim-item">El ecosistema de Dagster</h2>
+          <div class="grid-2x2">
+            <div class="card anim-item">
+              <div class="card-title">Dagster OSS</div>
+              <div class="card-desc">Gratis y open source (GitHub). <span class="inline-code">pip install dagster</span> y lo ejecutas tú.</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">Dagster+</div>
+              <div class="card-desc">Versión de pago alojada por Dagster Labs, con prueba de 30 días.</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">dg CLI</div>
+              <div class="card-desc">Línea de comandos para crear y ejecutar proyectos.</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">dagster.io</div>
+              <div class="card-desc">Web oficial: documentación, blog y comunidad.</div>
+            </div>
+          </div>
+        </div>
+
+        <svg class="dag-deco anim-item" viewBox="0 0 320 110">
+          <path class="dag-line" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <path class="dag-pulse" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <rect class="dag-node" x="8" y="34" width="66" height="42" rx="11"></rect>
+          <rect class="dag-node" x="128" y="6" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="128" y="68" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="246" y="34" width="66" height="42" rx="11"></rect>
+        </svg>
+        <div class="slide-number">03</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 04 (OSCURO) ==================== -->
+    <section class="slide" data-theme="dark" data-name="usos" data-title="¿Para qué se usa?">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>usos</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h2 class="slide-title anim-item">¿Para qué se usa?</h2>
+          <div class="grid-2x2">
+            <div class="card anim-item">
+              <div class="card-title">ETL / ELT</div>
+              <div class="card-desc">Mover y transformar datos entre sistemas</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">Analítica con dbt</div>
+              <div class="card-desc">Orquestar modelos dbt como assets</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">Machine learning</div>
+              <div class="card-desc">Entrenar y publicar modelos de forma reproducible</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">Calidad de datos</div>
+              <div class="card-desc">Validar con asset checks antes de publicar</div>
+            </div>
+          </div>
+        </div>
+
+        <svg class="dag-deco anim-item" viewBox="0 0 320 110">
+          <path class="dag-line" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <path class="dag-pulse" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <rect class="dag-node" x="8" y="34" width="66" height="42" rx="11"></rect>
+          <rect class="dag-node" x="128" y="6" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="128" y="68" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="246" y="34" width="66" height="42" rx="11"></rect>
+        </svg>
+        <div class="slide-number">04</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 05 (OSCURO) ==================== -->
+    <section class="slide" data-theme="dark" data-name="codigo_dg" data-title="Dagster en código: el CLI">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>codigo_dg</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h2 class="slide-title anim-item">Dagster en código: el CLI</h2>
+          <div class="code-grid">
+            <!-- Panel Terminal -->
+            <div class="code-window anim-item">
+              <div class="code-win-header">
+                <div class="win-dots"><span></span><span></span><span></span></div>
+                <span class="win-title">terminal</span>
+              </div>
+              <div class="code-content"><span class="tok-prompt">$</span> <span class="tok-cmd">python -m venv venv</span><span class="badge-num">1</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">venv\Scripts\activate</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">pip install dagster dagster-webserver polars</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">dagster project scaffold --name proyecto_coches</span><span class="badge-num">1</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">cd proyecto_coches</span>
+<span class="tok-prompt">$</span> <span class="tok-cmd">dagster dev</span>
+<span class="tok-comment"># alternativa moderna: uvx create-dagster@latest project demo</span></div>
+            </div>
+
+            <!-- Panel Python -->
+            <div class="code-window anim-item">
+              <div class="code-win-header">
+                <div class="win-dots"><span></span><span></span><span></span></div>
+                <span class="win-title">src/demo/defs/assets.py</span>
+              </div>
+              <div class="code-content"><span class="tok-kw">import</span> dagster <span class="tok-kw">as</span> dg
+
+<span class="tok-dec">@dg.asset</span><span class="badge-num green">2</span>
+<span class="tok-kw">def</span> <span class="tok-fn">numeros</span>():
+    <span class="tok-kw">return</span> [<span class="tok-num">1</span>, <span class="tok-num">2</span>, <span class="tok-num">3</span>]
+
+<span class="tok-dec">@dg.asset</span>
+<span class="tok-kw">def</span> <span class="tok-fn">suma</span>(numeros):<span class="badge-num green">3</span>
+    <span class="tok-kw">return</span> <span class="tok-fn">sum</span>(numeros)</div>
+            </div>
+          </div>
+
+          <div class="legend-bar anim-item">
+            <span>① prepara el entorno y crea el proyecto · ② función = dato · ③ parámetro = dependencia</span>
+          </div>
+        </div>
+
+        <div class="slide-number">05</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 06 (CLARO) ==================== -->
+    <section class="slide" data-theme="light" data-name="competencia" data-title="Dagster frente a la competencia">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>competencia</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h2 class="slide-title anim-item">Dagster frente a la competencia</h2>
+          <div class="grid-3">
+            <!-- Apache Airflow -->
+            <div class="card comp-card anim-item">
+              <div class="comp-logo-wrap">
+                <svg width="175" height="48" viewBox="0 0 220 60" fill="none">
+                  <!-- Molinillo Airflow -->
+                  <path d="M30 30 L10 8 C22 6 35 12 36 22 Z" fill="#E43921"></path>
+                  <path d="M30 30 L52 10 C54 22 48 35 38 36 Z" fill="#00C7D4"></path>
+                  <path d="M30 30 L50 52 C38 54 25 48 24 38 Z" fill="#00AD46"></path>
+                  <path d="M30 30 L8 50 C6 38 12 25 22 24 Z" fill="#017CEE"></path>
+                  <circle cx="30" cy="30" r="2.5" fill="#0F172A"></circle>
+                  <text x="64" y="24" fill="#475569" font-family="Inter, sans-serif" font-size="13" font-weight="600">Apache</text>
+                  <text x="64" y="47" fill="#0F172A" font-family="Inter, sans-serif" font-size="25" font-weight="700">Airflow</text>
+                </svg>
+              </div>
+              <div class="card-title">Apache Airflow</div>
+              <div class="card-desc">Piensa en tareas y DAGs. Muy maduro y con una comunidad enorme.</div>
+            </div>
+
+            <!-- Azure Data Factory -->
+            <div class="card comp-card anim-item">
+              <div class="comp-logo-wrap">
+                <svg width="205" height="48" viewBox="0 0 245 60" fill="none">
+                  <!-- Fábrica Azure Data Factory -->
+                  <path d="M10 14 L10 50 C10 52 12 54 14 54 L50 54 C52 54 54 52 54 50 L54 26 L42 36 L42 26 L30 36 L30 14 Z" fill="#0078D4"></path>
+                  <ellipse cx="20" cy="14" rx="10" ry="4" fill="#50E6FF"></ellipse>
+                  <ellipse cx="20" cy="14" rx="6" ry="2" fill="#005A9E"></ellipse>
+                  <rect x="17" y="42" width="7" height="7" rx="1" fill="#FFFFFF"></rect>
+                  <rect x="29" y="42" width="7" height="7" rx="1" fill="#FFFFFF"></rect>
+                  <rect x="41" y="42" width="7" height="7" rx="1" fill="#FFFFFF"></rect>
+                  <text x="64" y="38" fill="#1E293B" font-family="Inter, sans-serif" font-size="18.5" font-weight="700">Azure Data Factory</text>
+                </svg>
+              </div>
+              <div class="card-title">Azure Data Factory</div>
+              <div class="card-desc">Servicio gestionado de Azure, visual y de poco código. Ligado a Azure.</div>
+            </div>
+
+            <!-- Dagster -->
+            <div class="card comp-card featured anim-item">
+              <div class="comp-logo-wrap">
+                <svg width="165" height="48" viewBox="0 0 190 60" fill="none">
+                  <path d="M28 8C15 8 7 17 7 29C7 34 10 39 14 42C11 45 8 46 6 45C8 49 14 50 18 48C16 51 14 54 11 55C16 57 22 54 26 49C27 53 29 56 32 57C34 54 35 50 35 46C39 49 43 50 48 47C44 45 42 42 41 39C47 36 50 31 50 25C50 14 41 8 28 8Z" fill="#6A53E8"></path>
+                  <circle cx="22" cy="27" r="5.5" fill="#FFFFFF"></circle>
+                  <circle cx="35" cy="27" r="5.5" fill="#FFFFFF"></circle>
+                  <circle cx="23.5" cy="27.5" r="3" fill="#0F1221"></circle>
+                  <circle cx="36.5" cy="27.5" r="3" fill="#0F1221"></circle>
+                  <text x="60" y="39" fill="#0F172A" font-family="Inter, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.03em">dagster</text>
+                </svg>
+              </div>
+              <div class="card-title">Dagster</div>
+              <div class="card-desc">Piensa en datos (assets). Código Python, pruebas locales y lineage incluido.</div>
+            </div>
+          </div>
+        </div>
+
+        <svg class="dag-deco anim-item" viewBox="0 0 320 110">
+          <path class="dag-line" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <path class="dag-pulse" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <rect class="dag-node" x="8" y="34" width="66" height="42" rx="11"></rect>
+          <rect class="dag-node" x="128" y="6" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="128" y="68" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="246" y="34" width="66" height="42" rx="11"></rect>
+        </svg>
+        <div class="slide-number">06</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 07 (OSCURO) ==================== -->
+    <section class="slide" data-theme="dark" data-name="empleo" data-title="Salidas laborales">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>empleo</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h2 class="slide-title anim-item">Salidas laborales</h2>
+          <div class="grid-2x2">
+            <div class="card anim-item">
+              <div class="card-title">Data Engineer</div>
+              <div class="card-desc">Construye y mantiene pipelines</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">Analytics Engineer</div>
+              <div class="card-desc">Modela datos con SQL y dbt</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">MLOps Engineer</div>
+              <div class="card-desc">Lleva modelos a producción</div>
+            </div>
+            <div class="card anim-item">
+              <div class="card-title">DataOps</div>
+              <div class="card-desc">Mantiene la plataforma de datos</div>
+            </div>
+          </div>
+
+          <div class="highlight-bar anim-item">
+            Se suele pedir: Python, SQL, Git y algo de cloud.
+          </div>
+        </div>
+
+        <svg class="dag-deco anim-item" viewBox="0 0 320 110">
+          <path class="dag-line" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <path class="dag-pulse" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <rect class="dag-node" x="8" y="34" width="66" height="42" rx="11"></rect>
+          <rect class="dag-node" x="128" y="6" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="128" y="68" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="246" y="34" width="66" height="42" rx="11"></rect>
+        </svg>
+        <div class="slide-number">07</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 08 (CLARO) ==================== -->
+    <section class="slide" data-theme="light" data-name="demo" data-title="Demo en vivo: Dagster open source">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>demo</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <h2 class="slide-title anim-item">Demo en vivo: Dagster open source</h2>
+          <div class="steps-list">
+            <div class="step-row anim-item">
+              <div class="step-left">
+                <div class="step-num">1</div>
+                <div class="step-text">Instalar: <span class="inline-code">pip install dagster dagster-webserver polars</span></div>
+              </div>
+              <button class="copy-btn" data-copy="pip install dagster dagster-webserver polars">Copiar</button>
+            </div>
+
+            <div class="step-row anim-item">
+              <div class="step-left">
+                <div class="step-num">2</div>
+                <div class="step-text">Crear: <span class="inline-code">dagster project scaffold --name proyecto_coches</span></div>
+              </div>
+              <button class="copy-btn" data-copy="dagster project scaffold --name proyecto_coches">Copiar</button>
+            </div>
+
+            <div class="step-row anim-item">
+              <div class="step-left">
+                <div class="step-num">3</div>
+                <div class="step-text">Ejecutar: <span class="inline-code">dagster dev -f practica.py</span></div>
+              </div>
+              <button class="copy-btn" data-copy="dagster dev -f practica.py">Copiar</button>
+            </div>
+
+            <div class="step-row anim-item">
+              <div class="step-left">
+                <div class="step-num">4</div>
+                <div class="step-text">Abrir <span class="inline-code">localhost:3000</span> y <strong>Materialize all</strong></div>
+              </div>
+              <button class="copy-btn" data-copy="http://localhost:3000">Copiar URL</button>
+            </div>
+
+            <div class="step-row anim-item">
+              <div class="step-left">
+                <div class="step-num">5</div>
+                <div class="step-text">Revisar <strong>Runs</strong>, <strong>logs</strong> y <strong>Automation</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <svg class="dag-deco anim-item" viewBox="0 0 320 110">
+          <path class="dag-line" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <path class="dag-pulse" d="M74 55 L128 24 M74 55 L128 86 M192 24 L246 55 M192 86 L246 55"></path>
+          <rect class="dag-node" x="8" y="34" width="66" height="42" rx="11"></rect>
+          <rect class="dag-node" x="128" y="6" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="128" y="68" width="64" height="36" rx="10"></rect>
+          <rect class="dag-node" x="246" y="34" width="66" height="42" rx="11"></rect>
+        </svg>
+        <div class="slide-number">08</div>
+      </div>
+    </section>
+
+    <!-- ==================== DIAPOSITIVA 09 (OSCURO) ==================== -->
+    <section class="slide" data-theme="dark" data-name="despedida" data-title="¡Gracias!">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <div class="asset-pill">
+            <span class="status-dot"></span>
+            <span>asset: <strong>despedida</strong> · Materialized</span>
+          </div>
+        </div>
+
+        <div class="slide-body">
+          <div class="outro-layout">
+            <div>
+              <h2 class="hero-title anim-item" style="margin-bottom: 6px;">¡Gracias!</h2>
+              <div class="run-pill anim-item">Run succeeded ✓</div>
+              <p class="hero-subtitle anim-item" style="margin-bottom: 0;">Ahora, a la práctica</p>
+            </div>
+
+            <div class="mascot-wrap anim-item">
+              <!-- Mascota morada tipo medusa/pulpo sonriente -->
+              <svg class="mascot-svg" viewBox="0 0 260 240" fill="none" aria-label="Mascota Dagster">
+                <!-- Burbujitas laterales -->
+                <circle cx="28" cy="170" r="10" stroke="#94A3B8" stroke-width="3" opacity="0.65"></circle>
+                <circle cx="222" cy="168" r="12" stroke="#94A3B8" stroke-width="3" opacity="0.65"></circle>
+                <circle cx="238" cy="172" r="7" stroke="#94A3B8" stroke-width="2.5" opacity="0.5"></circle>
+
+                <!-- 5 Tentáculos ondulados -->
+                <path d="M68 122 C68 160, 74 185, 58 205" stroke="#7B68FF" stroke-width="18" stroke-linecap="round"></path>
+                <path d="M98 122 C96 162, 114 182, 102 212" stroke="#7B68FF" stroke-width="18" stroke-linecap="round"></path>
+                <path d="M130 122 C132 162, 146 185, 134 216" stroke="#7B68FF" stroke-width="18" stroke-linecap="round"></path>
+                <path d="M162 122 C168 160, 152 184, 162 212" stroke="#7B68FF" stroke-width="18" stroke-linecap="round"></path>
+                <path d="M192 122 C192 160, 198 182, 206 204" stroke="#7B68FF" stroke-width="18" stroke-linecap="round"></path>
+
+                <!-- Cúpula semicircular -->
+                <path d="M52 126 C52 72, 86 42, 130 42 C174 42, 208 72, 208 126 Z" fill="#7B68FF"></path>
+
+                <!-- Ojos grandes -->
+                <circle cx="104" cy="92" r="16" fill="#F1F5F9"></circle>
+                <circle cx="156" cy="92" r="16" fill="#F1F5F9"></circle>
+                <circle cx="108" cy="93" r="6.5" fill="#0F1221"></circle>
+                <circle cx="152" cy="93" r="6.5" fill="#0F1221"></circle>
+
+                <!-- Sonrisa simpática -->
+                <path d="M110 116 Q130 132 150 116" stroke="#0F1221" stroke-width="6.5" stroke-linecap="round" fill="none"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-number">09</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BARRA DE CONTROLES DISCRETA (AUTO-OCULTABLE) -->
+  <nav class="toolbar" id="toolbar" aria-label="Controles de presentación">
+    <button class="tb-btn" id="btnPrev" title="Anterior (←)">← Ant</button>
+    <span class="tb-counter" id="slideCounter">01 / 09</span>
+    <button class="tb-btn" id="btnNext" title="Siguiente (→ / Espacio)">Sig →</button>
+    <div class="tb-divider"></div>
+    <button class="tb-btn" id="btnMode" title="Alternar modo Automático / Paso a Paso (Tecla P)">⚡ Automático</button>
+    <button class="tb-btn" id="btnGrid" title="Vista de cuadrícula (Tecla G)">⊞ Vista</button>
+    <button class="tb-btn" id="btnFull" title="Pantalla completa (Tecla F)">⛶ Full</button>
+    <div class="tb-divider"></div>
+    <button class="tb-btn" id="btnDownload" title="Descargar archivo HTML autocontenido">⬇ HTML</button>
+  </nav>
+
+  <!-- VISTA DE CUADRÍCULA DE TODAS LAS DIAPOSITIVAS -->
+  <div class="grid-overlay" id="gridOverlay" aria-hidden="true">
+    <div class="grid-overlay-header">
+      <h3 style="font-size:20px; font-weight:700;">Todas las diapositivas (Pulsa Esc o G para cerrar)</h3>
+      <button class="tb-btn" id="btnCloseGrid" style="color:#F8FAFC; border-color:#2A2F4F;">✕ Cerrar</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </div>
+
+  <!-- TOAST DE NOTIFICACIÓN -->
+  <div id="toast"></div>
+
+  <script>
+    (function () {
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const pipeNodes = Array.from(document.querySelectorAll('.pipe-node'));
+      const pipelineProgress = document.getElementById('pipelineProgress');
+      const slideCounter = document.getElementById('slideCounter');
+      const btnPrev = document.getElementById('btnPrev');
+      const btnNext = document.getElementById('btnNext');
+      const btnMode = document.getElementById('btnMode');
+      const btnGrid = document.getElementById('btnGrid');
+      const btnCloseGrid = document.getElementById('btnCloseGrid');
+      const btnFull = document.getElementById('btnFull');
+      const btnDownload = document.getElementById('btnDownload');
+      const toolbar = document.getElementById('toolbar');
+      const gridOverlay = document.getElementById('gridOverlay');
+      const overviewGrid = document.getElementById('overviewGrid');
+      const toastEl = document.getElementById('toast');
+
+      let currentIndex = 0;
+      let stepMode = false; // false = Automático, true = Paso a Paso
+      let stepCursor = 0;
+      let idleTimer = null;
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+      }
+
+      // Construir vista de cuadrícula
+      function buildOverview() {
+        overviewGrid.innerHTML = '';
+        slides.forEach((slide, idx) => {
+          const isLight = slide.dataset.theme === 'light';
+          const card = document.createElement('div');
+          card.className = 'overview-card' + (isLight ? ' light-preview' : '') + (idx === currentIndex ? ' current' : '');
+          const num = String(idx + 1).padStart(2, '0');
+          card.innerHTML = `
+            <div class="ov-top">
+              <span>asset: ${slide.dataset.name}</span>
+              <span>${num}</span>
+            </div>
+            <div class="ov-title">${slide.dataset.title}</div>
+          `;
+          card.addEventListener('click', () => {
+            goToSlide(idx);
+            toggleGrid(false);
+          });
+          overviewGrid.appendChild(card);
+        });
+      }
+
+      function revealItemsAuto(slide) {
+        const items = Array.from(slide.querySelectorAll('.anim-item'));
+        items.forEach((el) => el.classList.remove('revealed'));
+        items.forEach((el, i) => {
+          setTimeout(() => {
+            if (slides[currentIndex] === slide) {
+              el.classList.add('revealed');
+            }
+          }, 70 + i * 95);
+        });
+        stepCursor = items.length;
+      }
+
+      function prepareStepMode(slide) {
+        const items = Array.from(slide.querySelectorAll('.anim-item'));
+        items.forEach((el) => el.classList.remove('revealed'));
+        // Revelar el primer elemento (título) inmediatamente
+        if (items.length > 0) {
+          setTimeout(() => items[0].classList.add('revealed'), 60);
+          stepCursor = 1;
+        } else {
+          stepCursor = 0;
+        }
+      }
+
+      function updatePipeline() {
+        const pct = (currentIndex / (slides.length - 1)) * 100;
+        pipelineProgress.style.height = `calc(${pct}% - 20px)`;
+        if (currentIndex === 0) pipelineProgress.style.height = '0%';
+
+        pipeNodes.forEach((node, idx) => {
+          node.classList.remove('active', 'visited');
+          if (idx < currentIndex) node.classList.add('visited');
+          if (idx === currentIndex) node.classList.add('active');
+        });
+      }
+
+      function goToSlide(index) {
+        if (index < 0 || index >= slides.length) return;
+        slides[currentIndex].classList.remove('active');
+        currentIndex = index;
+        const activeSlide = slides[currentIndex];
+        activeSlide.classList.add('active');
+
+        // Cambiar tema claro / oscuro
+        if (activeSlide.dataset.theme === 'light') {
+          document.body.classList.add('theme-light');
+        } else {
+          document.body.classList.remove('theme-light');
+        }
+
+        // Actualizar contador y pipeline
+        slideCounter.textContent = `${String(currentIndex + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+        updatePipeline();
+
+        // Animaciones
+        if (stepMode) {
+          prepareStepMode(activeSlide);
+        } else {
+          revealItemsAuto(activeSlide);
+        }
+      }
+
+      function nextAction() {
+        if (gridOverlay.classList.contains('open')) return;
+        const activeSlide = slides[currentIndex];
+        const items = Array.from(activeSlide.querySelectorAll('.anim-item'));
+
+        if (stepMode && stepCursor < items.length) {
+          items[stepCursor].classList.add('revealed');
+          stepCursor++;
+        } else if (currentIndex < slides.length - 1) {
+          goToSlide(currentIndex + 1);
+        }
+      }
+
+      function prevAction() {
+        if (gridOverlay.classList.contains('open')) return;
+        if (currentIndex > 0) {
+          goToSlide(currentIndex - 1);
+        }
+      }
+
+      function toggleStepMode() {
+        stepMode = !stepMode;
+        if (stepMode) {
+          btnMode.textContent = '⏯ Paso a Paso';
+          btnMode.classList.add('active-mode');
+          showToast('Modo Paso a Paso activado');
+        } else {
+          btnMode.textContent = '⚡ Automático';
+          btnMode.classList.remove('active-mode');
+          revealItemsAuto(slides[currentIndex]);
+          showToast('Modo Automático activado');
+        }
+      }
+
+      function toggleGrid(force) {
+        const shouldOpen = typeof force === 'boolean' ? force : !gridOverlay.classList.contains('open');
+        if (shouldOpen) {
+          buildOverview();
+          gridOverlay.classList.add('open');
+          gridOverlay.setAttribute('aria-hidden', 'false');
+        } else {
+          gridOverlay.classList.remove('open');
+          gridOverlay.setAttribute('aria-hidden', 'true');
+        }
+      }
+
+      function toggleFullscreen() {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen().catch(() => {
+            showToast('Pulsa F11 para pantalla completa');
+          });
+        } else {
+          document.exitFullscreen().catch(() => {});
+        }
+      }
+
+      // Copiar al portapapeles con execCommand (compatible con iframes y local)
+      function copyText(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Comando copiado ✓');
+        } catch (err) {
+          showToast('No se pudo copiar');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Descargar presentación autocontenida
+      function downloadPresentation() {
+        const clone = document.documentElement.cloneNode(true);
+        const clonedToast = clone.querySelector('#toast');
+        if (clonedToast) clonedToast.classList.remove('show');
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'presentacion-dagster.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('Descargando presentacion-dagster.html');
+      }
+
+      // Auto-ocultar barra de herramientas tras inactividad del ratón
+      function resetIdleTimer() {
+        toolbar.classList.remove('hidden-idle');
+        clearTimeout(idleTimer);
+        idleTimer = setTimeout(() => {
+          if (!gridOverlay.classList.contains('open')) {
+            toolbar.classList.add('hidden-idle');
+          }
+        }, 3200);
+      }
+
+      // Eventos
+      btnPrev.addEventListener('click', prevAction);
+      btnNext.addEventListener('click', nextAction);
+      btnMode.addEventListener('click', toggleStepMode);
+      btnGrid.addEventListener('click', () => toggleGrid());
+      btnCloseGrid.addEventListener('click', () => toggleGrid(false));
+      btnFull.addEventListener('click', toggleFullscreen);
+      btnDownload.addEventListener('click', downloadPresentation);
+
+      pipeNodes.forEach((node) => {
+        node.addEventListener('click', () => {
+          goToSlide(Number(node.dataset.slide));
+        });
+      });
+
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          copyText(btn.dataset.copy);
+        });
+      });
+
+      // Avance con clic en modo Paso a Paso
+      document.getElementById('deck').addEventListener('click', (e) => {
+        if (!stepMode) return;
+        if (e.target.closest('button') || e.target.closest('a')) return;
+        nextAction();
+      });
+
+      // Navegación por teclado
+      window.addEventListener('keydown', (e) => {
+        resetIdleTimer();
+        if (e.key === 'Escape' && gridOverlay.classList.contains('open')) {
+          toggleGrid(false);
+          return;
+        }
+        if (e.key === 'g' || e.key === 'G') {
+          toggleGrid();
+          return;
+        }
+        if (e.key === 'p' || e.key === 'P') {
+          toggleStepMode();
+          return;
+        }
+        if (e.key === 'f' || e.key === 'F') {
+          toggleFullscreen();
+          return;
+        }
+        if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') {
+          e.preventDefault();
+          nextAction();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          prevAction();
+        }
+      });
+
+      window.addEventListener('mousemove', resetIdleTimer);
+      window.addEventListener('touchstart', resetIdleTimer);
+
+      // Inicializar en diapositiva 01
+      goToSlide(0);
+      resetIdleTimer();
+    })();
+  </script>
+
+</body></html>
