@@ -1,15 +1,11 @@
 # Práctica Introductoria: Orquestación de Datos con Dagster + Polars
 
-En esta práctica vas a construir tu primer pipeline de datos orientado a **Assets** usando **Dagster (Open Source)** y **Polars**, analizando los resultados electorales por comunidad autónoma en España (`elecciones_espana.csv`).
-
----
+En esta práctica vas a construir tu primer pipeline de datos orientado a **Assets** usando **Dagster (Open Source)** y **Polars**, analizando los resultados de las Elecciones Generales de España de 2023 (`elecciones_espana.csv`).
 
 ## Requisitos previos
 
 * Tener instalado **Python 3.10+** y **Visual Studio Code**.
 * Clonar o descargar este repositorio en tu ordenador y abrir una terminal dentro de la carpeta del repositorio (donde está `elecciones_espana.csv`).
-
----
 
 ## Paso 1: Crear tu carpeta, el entorno virtual e instalar Dagster + Polars
 
@@ -27,8 +23,6 @@ pip install dagster dagster-webserver polars
 
 > **📸 Captura 1:** Haz una captura de pantalla de tu terminal mostrando la carpeta creada y el entorno virtual `(venv)` activado tras la instalación.
 
----
-
 ## Paso 2: Generar el proyecto de Dagster
 
 Dentro de tu carpeta (`practica_dagster`), genera la estructura base del proyecto y ábrelo en Visual Studio Code:
@@ -41,11 +35,9 @@ code .
 
 > **📸 Captura 2:** Haz una captura de pantalla de la terminal tras ejecutar `dagster project scaffold` (o de la estructura de carpetas generada en Visual Studio Code).
 
----
-
 ## Paso 3: Escribir los Assets y el Check de Calidad
 
-En Visual Studio Code, abre el archivo **`proyecto_elecciones/assets.py`**, borra todo su contenido y pega el siguiente código:
+En Visual Studio Code, abre el archivo **`proyecto_elecciones/assets.py`**, borra todo su contenido y pega el siguiente código. Fíjate en que los dos últimos assets (`resumen_por_partido` y `partido_ganador`) dependen de `votos_limpios`, lo que hará que Dagster ramifique el grafo en paralelo automáticamente:
 
 ```python
 import dagster as dg
@@ -58,7 +50,7 @@ def votos_crudos() -> pl.DataFrame:
     return pl.read_csv("../../elecciones_espana.csv")
 
 
-# 2. TRANSFORMACIÓN: Limpia nulos y calcula el % de voto por comunidad
+# 2. TRANSFORMACIÓN: Limpia nulos y calcula el % de voto por comunidad autónoma
 @dg.asset(group_name="pipeline_elecciones")
 def votos_limpios(votos_crudos: pl.DataFrame) -> pl.DataFrame:
     return (
@@ -66,7 +58,7 @@ def votos_limpios(votos_crudos: pl.DataFrame) -> pl.DataFrame:
         .drop_nulls()
         .with_columns([
             (
-                pl.col("votos") / pl.col("votos").sum().over("comunidad") * 100
+                pl.col("votos") / pl.col("votos").sum().over("comunidad_autonoma") * 100
             ).round(2).alias("porcentaje_comunidad")
         ])
     )
@@ -82,7 +74,7 @@ def check_votos_validos(votos_limpios: pl.DataFrame) -> dg.AssetCheckResult:
     )
 
 
-# 4. CARGA Y REPORTE FINAL: Agrupa por partido, exporta CSV y pinta tabla en la UI
+# 4. REPORTE GENERAL: Agrupa por partido, exporta CSV y pinta tabla en la UI
 @dg.asset(group_name="pipeline_elecciones")
 def resumen_por_partido(votos_limpios: pl.DataFrame) -> dg.MaterializeResult:
     resumen = (
@@ -114,9 +106,31 @@ def resumen_por_partido(votos_limpios: pl.DataFrame) -> dg.MaterializeResult:
             "vista_previa": dg.MetadataValue.md(tabla_md),
         }
     )
-```
 
----
+
+# 5. PARTIDO GANADOR: Rama paralela que calcula quién obtuvo más votos totales
+@dg.asset(group_name="pipeline_elecciones")
+def partido_ganador(votos_limpios: pl.DataFrame) -> dg.MaterializeResult:
+    ganador = (
+        votos_limpios
+        .group_by("partido")
+        .agg([
+            pl.col("votos").sum().alias("votos_totales"),
+            pl.col("escanos").sum().alias("escanos_totales"),
+        ])
+        .sort("votos_totales", descending=True)
+        .head(1)
+        .to_dicts()[0]
+    )
+
+    return dg.MaterializeResult(
+        metadata={
+            "partido_ganador": ganador["partido"],
+            "votos_totales": ganador["votos_totales"],
+            "escanos_totales": ganador["escanos_totales"],
+        }
+    )
+```
 
 ## Paso 4: Registrar los Assets y Checks en `definitions.py`
 
@@ -135,8 +149,6 @@ defs = dg.Definitions(
 )
 ```
 
----
-
 ## Paso 5: Arrancar Dagster y ejecutar el pipeline
 
 Asegúrate de estar dentro de la carpeta `proyecto_elecciones` con `(venv)` activo y ejecuta:
@@ -149,14 +161,13 @@ dagster dev
 
 Abre tu navegador en **`http://localhost:3000`** y sigue estos pasos:
 
-1. Ve a **Assets → View global asset lineage** para ver el grafo creado automáticamente (`votos_crudos → votos_limpios → resumen_por_partido`).
+1. Ve a **Assets → View global asset lineage** para ver el grafo ramificado que Dagster ha creado automáticamente (`votos_crudos → votos_limpios` dividiéndose hacia `resumen_por_partido` y `partido_ganador`).
 2. Pulsa el botón azul **Materialize all**.
 3. Haz clic en **`votos_limpios` → Checks** para comprobar que `check_votos_validos` está en verde.
-4. Haz clic en **`resumen_por_partido` → Metadata** para ver la tabla de votos y escaños renderizada dentro de Dagster, y comprueba que se ha generado `reporte_elecciones_final.csv` en tu carpeta.
+4. Haz clic en **`resumen_por_partido` → Metadata** para ver la tabla completa de votos y escaños, y comprueba que se ha generado `reporte_elecciones_final.csv` en tu carpeta.
+5. Haz clic en **`partido_ganador` → Metadata** para ver qué partido obtuvo más votos totales y cuántos escaños consiguió.
 
-> **📸 Captura 4:** Haz una captura de pantalla del **grafo de linaje (Asset Lineage)** en `localhost:3000` con los activos ya materializados en verde.
-
----
+> **📸 Captura 4:** Haz una captura de pantalla del **grafo de linaje (Asset Lineage)** en `localhost:3000` con todos los activos materializados en verde.
 
 ## Entrega de la práctica
 
@@ -165,11 +176,9 @@ Para completar la práctica, debes enviar las **4 capturas de pantalla** (en un 
 1. Creación de la carpeta y activación del entorno virtual (`venv`).
 2. Generación del proyecto de Dagster (`dagster project scaffold`).
 3. Arranque del servidor de Dagster en la terminal (`dagster dev`).
-4. Vista del grafo de linaje en `http://localhost:3000` con los assets materializados.
-
----
+4. Vista del grafo de linaje ramificado en `http://localhost:3000` con los assets materializados.
 
 ## Retos extra (opcionales, si terminas rápido)
 
-1. **Nuevo Asset:** Crea un cuarto activo llamado `partidos_con_escanos` que dependa de `votos_limpios`, filtre solo las filas donde `escanos > 0` y lo guarde en `partidos_con_escanos.csv`. Guarda, pulsa **Reload definitions** en la web y observa la nueva rama del grafo.
+1. **Nuevo Asset:** Crea un activo llamado `partidos_con_escanos` que dependa de `votos_limpios`, filtre solo las filas donde `escanos > 0` y lo guarde en `partidos_con_escanos.csv`. Guarda, pulsa **Reload definitions** en la web y observa la tercera rama del grafo.
 2. **Simular un fallo:** Cambia el nombre del archivo CSV en `votos_crudos` por uno que no exista, recarga definiciones y pulsa **Materialize all** para ver cómo Dagster detiene la cadena automáticamente.
